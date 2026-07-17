@@ -1,0 +1,19 @@
+.div-card {
+  border: 1px solid;
+  padding: 10px;
+}
+
+.div-rosa {
+  background-color: rgb(226, 45, 109);
+}
+
+.div-preto {
+  background-color: black;
+  color: white;
+}
+
+.btn {
+  border: 1px solid;
+  padding: 2px 4px;
+  border-radius: 16px;
+}
