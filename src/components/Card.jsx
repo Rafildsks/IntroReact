@@ -9,6 +9,7 @@ const Card = ({titulo, professor = "Não definido", horas, rosa, onclick, desc})
             <p>{horas}</p>
             <Button desc={desc} onclick={onclick}/>
         </div>
+        
         </>
     )
 }
